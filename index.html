@@ -539,7 +539,7 @@ function closeSpread() {
   slide.querySelector(`[data-spread="${name}"]`)?.focus({preventScroll:true});
 }
 function ending() {
-  return state.ending===0 ? `<div class="ending-copy"><p class="eyebrow">最後 / 這一年的感想</p><h2><span class="orange">2026，</span>一年過出了<br>好幾年的感覺。</h2><p class="muted">真的，有點波折。</p></div>${char('point','ending-character')}` : `<div class="ending-copy"><p class="eyebrow">那就，希望明年</p><h2><span class="orange">2027</span></h2><p class="wish">健康一點、順利一點。</p><p class="lazy">有運動活動拜託揪我，<br><strong>非常需要活動的一灘懶肉。</strong></p><p class="done">以上，我的近況更新完畢。</p></div>${char('thumb','ending-character')}${meltCat}${meltDog}`;
+  return state.ending===0 ? `<div class="ending-copy"><p class="eyebrow">最後 / 這一年的感想</p><h2><span class="orange">2026，</span>一年過出了<br>好幾年的感覺。</h2><p class="muted">真的，有點波折。</p></div>${char('point','ending-character')}` : `<div class="ending-copy"><p class="eyebrow">那就，希望明年</p><h2><span class="orange">2027</span></h2><p class="wish">健康一點、順利一點。</p><p class="lazy">有任何活動或運動行程歡迎揪我，<br><strong>非常需要出門的一灘懶肉。</strong></p><p class="done">以上，我的近況更新完畢。</p></div>${char('thumb','ending-character')}${meltCat}${meltDog}`;
 }
 // P15: a melted puddle of a dog oozing back and forth in the empty middle area.
 const meltDog = `<div class="melt-track" aria-hidden="true"><div class="melt-dog"><svg viewBox="0 0 300 150">
